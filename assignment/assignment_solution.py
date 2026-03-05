@@ -6,6 +6,10 @@ Two-period model with CARA utility, a risky asset, and a risk-free asset.
 
 import numpy as np
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+# Directory where this script lives – all figures are saved here
+OUT_DIR = Path(__file__).parent
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Default parameters
@@ -85,9 +89,9 @@ ax.set_title("CARA Flow Utility Function")
 ax.legend()
 ax.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig("task2_flow_utility.png", dpi=150)
+plt.savefig(OUT_DIR / "task2_flow_utility.pdf")
 plt.show()
-print("Task 2: Figure saved as 'task2_flow_utility.png'.\n")
+print("Task 2: Figure saved as 'task2_flow_utility.pdf'.\n")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -166,10 +170,10 @@ ax.set_title("Expected Lifetime Utility vs. Savings")
 ax.legend()
 ax.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig("task4_expected_utility.png", dpi=150)
+plt.savefig(OUT_DIR / "task4_expected_utility.pdf")
 plt.show()
 
-print("Task 4: Figure saved as 'task4_expected_utility.png'.")
+print("Task 4: Figure saved as 'task4_expected_utility.pdf'.")
 print()
 print("Intuition:")
 print("  Each curve is single-peaked, reflecting the intertemporal trade-off:")
@@ -258,10 +262,10 @@ ax.set_ylabel("Optimal Risky Share $\\alpha^*$")
 ax.set_title("Optimal Risky Share vs. Risk Aversion")
 ax.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig("task7_alpha_vs_gamma.png", dpi=150)
+plt.savefig(OUT_DIR / "task7_alpha_vs_gamma.pdf")
 plt.show()
 
-print("Task 7: Figure saved as 'task7_alpha_vs_gamma.png'.")
+print("Task 7: Figure saved as 'task7_alpha_vs_gamma.pdf'.")
 print()
 print("Finding: α* decreases monotonically in γ.")
 print("  A higher γ means stronger aversion to the variance of c₂. The")
@@ -290,10 +294,10 @@ ax.set_ylabel("Optimal Risky Share $\\alpha^*$")
 ax.set_title("Optimal Risky Share vs. Return Volatility")
 ax.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig("task8_alpha_vs_sigma.png", dpi=150)
+plt.savefig(OUT_DIR / "task8_alpha_vs_sigma.pdf")
 plt.show()
 
-print("Task 8: Figure saved as 'task8_alpha_vs_sigma.png'.")
+print("Task 8: Figure saved as 'task8_alpha_vs_sigma.pdf'.")
 print()
 print("Finding: α* decreases (weakly monotonically) as σ rises.")
 print("  Higher σ increases the variance of the risky return without")
